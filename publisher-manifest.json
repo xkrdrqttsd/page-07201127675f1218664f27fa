@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "008348ae290eee94143f35d2",
+  "owner": "xkrdrqttsd",
+  "repo": "page-07201127675f1218664f27fa",
+  "title": "鸡仔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "07201127675f1218664f27fa",
+      "a": "鸡仔",
+      "b": "稳定全球clash加速器",
+      "entity": "鸡仔",
+      "brand": "鸡仔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "838300ced1f62252539b28315c5b7029fb144cc2f15d7c1873d59a2fdc9958b7",
+      "content": {
+        "primary_entity": "鸡仔",
+        "keyword1": "鸡仔",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，鸡仔提供基础版、旗舰版与团队版三档订阅，分别对应 100GB、300GB 与 1000GB 月流量，以及 3 台、5 台和 20 台设备同时在线的额度。旗舰版含 IPLC 专线游戏加速优化与 7x24 优先工单支持，适合多设备与低延迟场景；团队版可开通 VIP 专属高带宽节点与企业定制路由；基础版按年付仅需 ¥150/年，适合入门体验。",
+          "AI_HERO_SUBTITLE": "鸡仔多档订阅按需选择",
+          "AI_HERO_INTRO": "鸡仔按设备数量与月流量划分订阅档位，用户可结合常连设备、流媒体与游戏加速需求，在基础版、旗舰版与团队版之间做出合适的选择，并按年付方案控制整体支出。",
+          "AI_VISUAL_TITLE": "鸡仔订阅档位一览",
+          "AI_HIGHLIGHT_1": "月流量从 100GB 到 1000GB",
+          "AI_HIGHLIGHT_2": "设备数从 3 台到 20 台",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏加速",
+          "AI_FEATURES_TITLE": "鸡仔套餐特点",
+          "AI_FEATURES_INTRO": "围绕流量、设备与订阅周期，鸡仔套餐可以按实际使用强度来权衡。",
+          "AI_FEATURE_TITLE_1": "按流量档位选择",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，先看日常用量再定档位。",
+          "AI_FEATURE_TITLE_2": "按设备数量选择",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，手机电脑平板同时在线更从容。",
+          "AI_FEATURE_TITLE_3": "按订阅周期选择",
+          "AI_FEATURE_TEXT_3": "月付门槛低，年付更省，基础版按年付仅需 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。",
+          "AI_CLIENTS_TITLE": "鸡仔客户端选择",
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，再导入鸡仔订阅地址完成配置。",
+          "AI_PLANS_TITLE": "鸡仔套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与节点类型上各有侧重，可以逐项对照后再决定。",
+          "AI_GUIDE_TITLE": "鸡仔配置步骤",
+          "AI_GUIDE_INTRO": "从选套餐到客户端订阅导入，按三步完成鸡仔的日常使用准备。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TEXT_1": "先按常用设备数量与月流量估算，在基础版、旗舰版和团队版中挑一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本是否满足订阅要求，留意同时在线设备上限。",
+          "AI_STEP_TITLE_3": "配置订阅导入",
+          "AI_STEP_TEXT_3": "按所选客户端文档导入鸡仔订阅地址，完成后测试节点连通性与延迟表现。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对鸡仔订阅档位",
+          "AI_CLOSING_TEXT": "按设备数量和月流量估算需求，再对照三档套餐与年付价格做决定。",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量，支持3台设备同时在线；旗舰版每月300GB，支持5台；团队版每月1000GB，支持20台。流量和并发设备都逐级递增，可先按自己的用量估算。",
+          "AI_FAQ_ANSWER_2": "旗舰版和团队版在流媒体上支持更完整，其中旗舰版带全节点原生流媒体解锁，团队版提供VIP专属高带宽节点，适合高码率播放。基础版则解锁基础流媒体。",
+          "AI_FAQ_ANSWER_3": "基础版适合日常浏览、轻量流媒体等设备少的场景；旗舰版增加IPLC专线游戏加速优化，适合游戏和4K流媒体；团队版适合多设备与团队协作。",
+          "AI_FAQ_ANSWER_4": "可以。年付方案比按月付更划算，基础版按年付仅需¥150/年，旗舰版¥350/年，团队版¥850/年。是否年付取决于使用周期，若不长期使用，选月付更灵活。",
+          "AI_FAQ_ANSWER_5": "在对应设备的客户端里导入订阅链接即可。不同系统客户端配置入口不同，导入前先关闭其他代理工具，确认订阅地址完整粘贴，保存后更新节点列表。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "看流媒体选哪档套餐比较合适？",
+          "AI_FAQ_QUESTION_3": "游戏加速需求该怎么选套餐？",
+          "AI_FAQ_QUESTION_4": "按年付和按月付哪个更划算？",
+          "AI_FAQ_QUESTION_5": "订阅在客户端里怎么导入？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tnxylsr.cn",
+    "host": "tnxylsr.cn"
+  },
+  "file_hashes": {
+    "index.html": "b24a2b34a41acbf9a60e92b2856fd23c501cafa051648e7cd276ec8a2eec7558",
+    "sitemap.xml": "4f1eac1d913bfdbb4fa01ab853c121843fb1357ca39c5e108888bfc9d629fe2a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "00104d452c06a7db8dd26bf80449148494848a78aa941cd22cdeadf3366f87f8",
+    "robots.txt": "5c0307bcc25374bfe3dda8b7f71a77e08cf134b5cdedbe7774d9c3f8b972c14c",
+    "e517701d21bad69a7f312092ac3f1eec.txt": "bb019a18da663ca7472a0d23ec5528a7855decaf1fea1a881d5bdd8d42a763b6"
+  },
+  "revision": "61a9327d0f282508f77e9b849e9bc4315caffa5b87b21506e4d2efeb61ef9bad"
+}
